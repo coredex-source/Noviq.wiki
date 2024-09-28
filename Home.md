@@ -1,7 +1,7 @@
-Welcome to the litecode wiki!
+# Welcome to the litecode wiki!
 
 
-#Here is the current syntax and available features -
+# Here is the current syntax and available features -
 
 display()
 - Syntax:
